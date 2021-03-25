@@ -1,1 +1,1 @@
-Welcome to the CSE499A wiki!# 
+# Welcome to the CSE499A wiki
